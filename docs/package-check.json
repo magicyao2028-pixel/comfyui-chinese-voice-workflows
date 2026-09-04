@@ -1,0 +1,51 @@
+{
+  "date": "2026-09-04",
+  "new_generation_submitted": false,
+  "workflow_hashes_and_links": "7 passed",
+  "markdown_local_links": "passed",
+  "personal_paths_and_token_patterns": "none found in text files",
+  "cli_dry_runs": {
+    "design": "passed; no network or generation",
+    "clone": "passed; no network or generation",
+    "direction": "passed; no network or generation"
+  },
+  "audio_files": {
+    "01_声音设计_验证样音.flac": {
+      "sample_rate": 24000,
+      "channels": 1,
+      "duration": 5.76,
+      "sha256": "b39619e76945a05040d0bf638a98c5ece34e4fb524f9bdfe702e300c1f6f43f2"
+    },
+    "02_声音克隆_验证样音.flac": {
+      "sample_rate": 24000,
+      "channels": 1,
+      "duration": 3.52,
+      "sha256": "9321a940a0e7b4e37a29d1f3ed01adc50e891de09b5ea61e6f782dce9f932caf"
+    },
+    "03_声音导演_验证样音.flac": {
+      "sample_rate": 24000,
+      "channels": 1,
+      "duration": 3.04,
+      "sha256": "de16aa6505407a3f779526128ec9bb95b77ec5208c1e22ffe0ce9b1b035862c8"
+    },
+    "BreezeTTS2_reference_demo.flac": {
+      "sample_rate": 24000,
+      "channels": 1,
+      "duration": 5.76,
+      "sha256": "b39619e76945a05040d0bf638a98c5ece34e4fb524f9bdfe702e300c1f6f43f2"
+    }
+  },
+  "live_node_registration": {
+    "status": "passed",
+    "nodes": [
+      "BreezeTTS2LoadModel",
+      "BreezeTTS2VoiceClone",
+      "BreezeTTS2VoiceDesign",
+      "BreezeTTS2VoiceDirection",
+      "BreezeWhisperTranscribe",
+      "LoadAudio",
+      "SaveAudio"
+    ],
+    "generation": false
+  }
+}

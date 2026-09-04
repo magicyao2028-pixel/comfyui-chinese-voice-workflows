@@ -1,0 +1,76 @@
+{
+  "date": "2026-09-04",
+  "node_repo": "https://github.com/Saganaki22/ComfyUI-Breeze-TTS-2",
+  "node_version": "1.4.2",
+  "node_commit": "0aaa6fd8a4694a9b504970ade4078be2d4620a0a",
+  "comfyui": "0.34.2",
+  "python": "3.13.11",
+  "packages": {
+    "torch": "2.9.1+cu130",
+    "torchaudio": "2.9.1+cu130",
+    "transformers": "4.57.6",
+    "numpy": "2.3.5",
+    "soundfile": "0.14.0"
+  },
+  "source": "Previous local configuration record; not regenerated during packaging",
+  "generation": {
+    "design": {
+      "seconds_elapsed": 24.11,
+      "sample_rate": 24000,
+      "duration": 5.76,
+      "peak": 0.5032958984375,
+      "rms": 0.09176944194446685,
+      "status": "passed"
+    },
+    "clone": {
+      "seconds_elapsed": 12.13,
+      "sample_rate": 24000,
+      "duration": 3.52,
+      "peak": 0.467010498046875,
+      "rms": 0.07853264214593608,
+      "status": "passed"
+    },
+    "direction": {
+      "seconds_elapsed": 10.08,
+      "sample_rate": 24000,
+      "duration": 3.04,
+      "peak": 0.416259765625,
+      "rms": 0.08237046057419274,
+      "status": "passed"
+    }
+  },
+  "visual_ui_test": "not_performed; Chrome unavailable",
+  "mcp_unit_tests_previous_run": {
+    "existing_passed": 34,
+    "breeze_passed": 15
+  },
+  "mcp_protocol_test_previous_run": {
+    "tool_count": 14,
+    "new_tools": [
+      "comfyui_prepare_breeze_tts",
+      "comfyui_run_breeze_tts"
+    ],
+    "profiles_ready": true,
+    "modes": [
+      {
+        "mode": "design",
+        "prepared": true,
+        "wrong_confirmation_blocked": true,
+        "auto_transcribe": false
+      },
+      {
+        "mode": "clone",
+        "prepared": true,
+        "wrong_confirmation_blocked": true,
+        "auto_transcribe": false
+      },
+      {
+        "mode": "direction",
+        "prepared": true,
+        "wrong_confirmation_blocked": true,
+        "auto_transcribe": true
+      }
+    ],
+    "new_generation_submitted": false
+  }
+}

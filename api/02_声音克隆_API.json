@@ -1,0 +1,72 @@
+{
+  "1": {
+    "class_type": "BreezeTTS2LoadModel",
+    "inputs": {
+      "model": "bf16 (best quality)",
+      "dtype": "bf16",
+      "device": "auto",
+      "attention": "sdpa",
+      "decode_mode": "eager",
+      "download_if_missing": false
+    }
+  },
+  "4": {
+    "class_type": "LoadAudio",
+    "inputs": {
+      "audio": "BreezeTTS2_reference_demo.flac"
+    }
+  },
+  "5": {
+    "class_type": "BreezeWhisperTranscribe",
+    "inputs": {
+      "audio": [
+        "4",
+        0
+      ],
+      "model": "whisper-large-v3-turbo",
+      "dtype": "auto",
+      "language": "chinese",
+      "task": "transcribe",
+      "chunk_length_s": 0,
+      "download_if_missing": false
+    }
+  },
+  "2": {
+    "class_type": "BreezeTTS2VoiceClone",
+    "inputs": {
+      "breeze_model": [
+        "1",
+        0
+      ],
+      "text": "故事才刚刚开始，请和我一起继续向前。",
+      "reference_audio": [
+        "5",
+        0
+      ],
+      "reference_text": [
+        "5",
+        1
+      ],
+      "cfg_scale": 1.0,
+      "max_new_tokens": 512,
+      "temperature": 0.9,
+      "top_k": 50,
+      "top_p": 1.0,
+      "repetition_penalty": 1.1,
+      "depth_temperature": 0.9,
+      "depth_top_k": 50,
+      "depth_top_p": 1.0,
+      "seed": 42
+    }
+  },
+  "3": {
+    "class_type": "SaveAudio",
+    "inputs": {
+      "audio": [
+        "2",
+        0
+      ],
+      "filename_prefix": "BreezeTTS2/clone"
+    }
+  }
+}

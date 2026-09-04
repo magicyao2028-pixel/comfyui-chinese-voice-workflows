@@ -1,0 +1,44 @@
+{
+  "1": {
+    "class_type": "BreezeTTS2LoadModel",
+    "inputs": {
+      "model": "bf16 (best quality)",
+      "dtype": "bf16",
+      "device": "auto",
+      "attention": "sdpa",
+      "decode_mode": "eager",
+      "download_if_missing": false
+    }
+  },
+  "2": {
+    "class_type": "BreezeTTS2VoiceDesign",
+    "inputs": {
+      "breeze_model": [
+        "1",
+        0
+      ],
+      "text": "你好，欢迎来到声音工作室。今天，我们一起把故事讲给世界听。",
+      "instruction": "年轻成年女性，普通话标准，声音清澈温暖，语速适中，自然亲切地说话。",
+      "cfg_scale": 4.0,
+      "max_new_tokens": 512,
+      "temperature": 0.9,
+      "top_k": 50,
+      "top_p": 1.0,
+      "repetition_penalty": 1.1,
+      "depth_temperature": 0.9,
+      "depth_top_k": 50,
+      "depth_top_p": 1.0,
+      "seed": 42
+    }
+  },
+  "3": {
+    "class_type": "SaveAudio",
+    "inputs": {
+      "audio": [
+        "2",
+        0
+      ],
+      "filename_prefix": "BreezeTTS2/design"
+    }
+  }
+}

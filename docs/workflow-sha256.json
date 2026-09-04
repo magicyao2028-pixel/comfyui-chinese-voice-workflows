@@ -1,0 +1,9 @@
+{
+  "workflows/00_三合一_默认声音设计.json": "cd5dbb95e423f8f2c9232f2411f282840b82f9eef76da757a49d5d331158756a",
+  "workflows/01_声音设计.json": "97f1457b34567ec810c64d22ecacdb99bfbfa6a6667a66865a6490b07f259add",
+  "api/01_声音设计_API.json": "acc59e13aa415df0fe667e397678e86e9dec3059c20450e5ab7b64eb8d47eb22",
+  "workflows/02_声音克隆.json": "5bbfa673ea066aac13dbb517dc2b9af2f2c6169dd221a5f78547a3aeeba52b4a",
+  "api/02_声音克隆_API.json": "3a26251c50b023cacc08ca347344ac1d98c1cd2326216795d2f51eaa6026bd41",
+  "workflows/03_声音导演.json": "e4f3dff293dc9c1820188f64bf776098826bb8c001401efd6974391f11e5ff21",
+  "api/03_声音导演_API.json": "1889d93531d14edd2fbe17e252735a5d538d3cd89c5e60aba67ed5bf30f8775e"
+}
