@@ -1,5 +1,7 @@
 # 中文配音工作流工具包 · ComfyUI
 
+[![CI](https://github.com/magicyao2028-pixel/comfyui-chinese-voice-workflows/actions/workflows/ci.yml/badge.svg)](https://github.com/magicyao2028-pixel/comfyui-chinese-voice-workflows/actions/workflows/ci.yml)
+
 面向中文旁白、角色台词和短剧配音学习与评测的 ComfyUI 工作流合集。包含声音设计、声音克隆、声音导演三种模式，以及共享模型加载器的三合一画布。
 
 **中文画布 · 中文参数手册 · 附参考样音 · 三套 API 模板。** 安装节点与模型后即可导入使用，不需要自行搭建连线。
@@ -41,6 +43,17 @@
 | 可运行的 API 示例 | [examples/call_comfyui.py](examples/call_comfyui.py) |
 | 既有实测记录与本次检查范围 | [验证记录](docs/验证记录.md) |
 | 来源和许可证边界 | [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) |
+
+## 离线完整性检查
+
+仓库自带可重复执行的发布检查。它会核对七份画布／API JSON 的结构和 SHA-256、节点引用、默认停用分支、本地文档链接、样音证据哈希，以及公开文本中的本机路径和常见密钥格式。
+
+```sh
+python scripts/validate_package.py
+python -m unittest discover -s tests -v
+```
+
+两条命令都只读取仓库文件，不加载模型、不连接 ComfyUI，也不会提交生成任务。持续集成在 Python 3.10 和 3.13 上执行相同检查，并额外运行设计、克隆、导演三种命令行预览。
 
 ## 当前基线
 

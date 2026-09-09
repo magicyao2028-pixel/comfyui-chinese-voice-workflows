@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  offline-package-gate:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Validate public package
+        run: python scripts/validate_package.py
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Exercise all three preview modes
+        run: |
+          python examples/call_comfyui.py --mode design --text "测试台词" --instruction "自然清晰"
+          python examples/call_comfyui.py --mode clone --reference-name BreezeTTS2_reference_demo.flac --text "测试台词"
+          python examples/call_comfyui.py --mode direction --reference-name BreezeTTS2_reference_demo.flac --text "测试台词" --instruction "语速稍慢"
