@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Validate the public workflow package without loading models or calling ComfyUI."""
 
 from __future__ import annotations

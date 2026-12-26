@@ -16,4 +16,12 @@
 
 项目名称使用“中文配音工作流工具包”；Breeze TTS 2 仅用于说明所对接模型。本项目不代表 BreezeBlue 或节点作者，不是官方发行版。
 
-本项目新增文档、工作流编排和 Python 示例在发布者拥有权利的范围内采用 [MIT License](LICENSE)。该许可明确不涵盖第三方节点、模型、tokenizer 权重和 `examples/*.flac` 模型输出。使用真人录音时应具有必要权利与明确同意。
+## 项目许可范围
+
+贡献者拥有权利的原创文档、工作流编排和项目代码（含 Python 示例、校验脚本、测试与 CI 配置）采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)。该许可明确不涵盖第三方节点、模型、tokenizer 权重和 `examples/*.flac` 模型输出。使用真人录音时应具有必要权利与明确同意。
+
+MITNC-1.0 covers only original documentation, workflow arrangements and project
+code to the extent owned by the contributors. Project code includes Python
+examples, validation scripts, tests and CI configuration. The license excludes
+third-party models, weights (including tokenizer weights), node implementations
+and generated audio files in `examples/*.flac`.

@@ -1,10 +1,13 @@
 # 中文配音工作流工具包 · ComfyUI
 
+[![Project license MITNC-1.0](https://img.shields.io/badge/project-MITNC--1.0-blue)](LICENSE)
 [![CI](https://github.com/magicyao2028-pixel/comfyui-chinese-voice-workflows/actions/workflows/ci.yml/badge.svg)](https://github.com/magicyao2028-pixel/comfyui-chinese-voice-workflows/actions/workflows/ci.yml)
 
 面向中文旁白、角色台词和短剧配音学习与评测的 ComfyUI 工作流合集。包含声音设计、声音克隆、声音导演三种模式，以及共享模型加载器的三合一画布。
 
 **中文画布 · 中文参数手册 · 附参考样音 · 三套 API 模板。** 安装节点与模型后即可导入使用，不需要自行搭建连线。
+
+[MIT + NO CLAUDE License（MITNC-1.0）](LICENSE) 仅适用于贡献者拥有权利的原创文档、工作流编排和项目代码（含 Python 示例、校验脚本、测试与 CI 配置）。第 2 条列明排除对象和使用限制。第三方节点、模型、权重及 `examples/*.flac` 样音均不在授权范围内，详见[项目许可范围](THIRD_PARTY_NOTICES.md#项目许可范围)。
 
 > 使用范围：模型当前采用研究与非商业许可证。商业配音、变现内容或商业使用模型输出需要另行取得 BreezeBlue 书面授权；本项目许可证不提供这些权利。参见[来源与许可证说明](THIRD_PARTY_NOTICES.md)。
 

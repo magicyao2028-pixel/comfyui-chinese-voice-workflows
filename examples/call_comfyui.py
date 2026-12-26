@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """中文配音工作流 HTTP 示例。默认仅预览；--submit 才生成。"""
 import argparse
 import json
